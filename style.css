@@ -489,9 +489,9 @@ nav a:hover {
 }
 
 .orbit-center {
-    width: 155px;
-    height: 155px;
-    border-radius: 50%;
+    width: 220px;
+    height: 294px;
+    border-radius: 50% 50% 18px 18px;
     overflow: hidden;
     border: 1px solid #a855d8;
     box-shadow:
@@ -504,6 +504,7 @@ nav a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
 }
 
 .floating-label {
@@ -1621,8 +1622,8 @@ footer p {
     }
 
     .orbit-center {
-        width: 110px;
-        height: 110px;
+        width: 145px;
+        height: 193px;
     }
 
     .hero-footer {
@@ -1678,6 +1679,11 @@ footer p {
     .hero-heading {
         font-size: 52px;
         letter-spacing: -3px;
+    }
+
+    .orbit-center {
+        width: 125px;
+        height: 167px;
     }
 
     .hero-buttons {
