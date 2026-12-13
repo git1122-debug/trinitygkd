@@ -1192,28 +1192,6 @@ nav a:hover {
     letter-spacing: 1.5px;
 }
 
-.dinky-intro-link,
-.gunjan-intro-link,
-.kiran-intro-link {
-    position: relative;
-    z-index: 2;
-    display: inline-block;
-    margin: 20px 14px 0 0;
-    color: #f0caff;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-}
-
-.dinky-intro-link:hover,
-.dinky-intro-link:focus-visible,
-.gunjan-intro-link:hover,
-.gunjan-intro-link:focus-visible,
-.kiran-intro-link:hover,
-.kiran-intro-link:focus-visible {
-    color: #fff;
-}
-
 .dinky-next-link {
     display: inline-block;
     margin-left: 20px;
