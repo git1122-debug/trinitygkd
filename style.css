@@ -1427,6 +1427,90 @@ nav a:hover {
     line-height: 1.5;
 }
 
+.kiran-web-section {
+    margin-top: 85px;
+}
+
+.kiran-web-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.kiran-web-card {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 155px;
+    place-items: center;
+    overflow: hidden;
+    padding: 24px;
+    border: 1px solid #704587;
+    background: linear-gradient(145deg, #21122c, #0d0812 75%);
+    box-shadow: 0 0 24px #a855d822;
+    text-align: center;
+    animation: kiranWebCardGlow 5s ease-in-out infinite;
+    transition: transform .4s ease, border-color .4s ease;
+}
+
+.kiran-web-card::before {
+    position: absolute;
+    top: -30%;
+    bottom: -30%;
+    left: -70%;
+    width: 45%;
+    background: linear-gradient(90deg, transparent, #eac4ff2b, transparent);
+    content: "";
+    pointer-events: none;
+    transform: skewX(-20deg);
+    animation: kiranWebCardShine 5.5s ease-in-out infinite;
+}
+
+.kiran-web-card:nth-child(2)::before {
+    animation-delay: .7s;
+}
+
+.kiran-web-card:nth-child(3)::before {
+    animation-delay: 1.4s;
+}
+
+.kiran-web-card:nth-child(4)::before {
+    animation-delay: 2.1s;
+}
+
+.kiran-web-card:hover {
+    transform: translateY(-7px);
+    border-color: #e0a4fa;
+}
+
+.kiran-web-card h3 {
+    position: relative;
+    color: #f5eafa;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(17px, 1.7vw, 23px);
+    line-height: 1.35;
+}
+
+.kiran-code-credit {
+    margin-top: 26px;
+    padding: 18px 22px;
+    border-left: 2px solid #c17ce0;
+    color: #ead9f2;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+@keyframes kiranWebCardShine {
+    0%, 15% { left: -70%; }
+    55%, 100% { left: 125%; }
+}
+
+@keyframes kiranWebCardGlow {
+    0%, 100% { box-shadow: 0 0 20px #a855d81b; }
+    50% { box-shadow: 0 0 34px #a855d844; }
+}
+
 @keyframes kiranSpotlightFloat {
     0%, 100% { transform: scale(1) translateY(0); }
     50% { transform: scale(1.025) translateY(-7px); }
@@ -2195,6 +2279,10 @@ footer p {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .kiran-web-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .dinky-intro-hero {
         padding-right: 7%;
         padding-left: 7%;
@@ -2399,6 +2487,15 @@ footer p {
 
     .kiran-work-grid {
         gap: 10px;
+    }
+
+    .kiran-web-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .kiran-web-card {
+        min-height: 125px;
     }
 
     .kiran-work-item figcaption {
