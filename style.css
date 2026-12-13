@@ -1448,7 +1448,9 @@ nav a:hover {
     border: 1px solid #704587;
     background: linear-gradient(145deg, #21122c, #0d0812 75%);
     box-shadow: 0 0 24px #a855d822;
+    color: inherit;
     text-align: center;
+    text-decoration: none;
     animation: kiranWebCardGlow 5s ease-in-out infinite;
     transition: transform .4s ease, border-color .4s ease;
 }
@@ -1481,6 +1483,11 @@ nav a:hover {
 .kiran-web-card:hover {
     transform: translateY(-7px);
     border-color: #e0a4fa;
+}
+
+.kiran-web-card:focus-visible {
+    outline: 2px solid #e0a4fa;
+    outline-offset: 4px;
 }
 
 .kiran-web-card h3 {
