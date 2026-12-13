@@ -1218,6 +1218,152 @@ nav a:hover {
     color: #d9a2f3;
 }
 
+.kiran-spotlight {
+    display: grid;
+    grid-template-columns: minmax(230px, .72fr) 1.28fr;
+    align-items: center;
+    gap: clamp(30px, 6vw, 85px);
+    margin-top: 90px;
+    padding: clamp(25px, 5vw, 65px);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 1px solid #633b78;
+    background:
+        radial-gradient(ellipse at 10% 100%, #44205488, transparent 48%),
+        linear-gradient(135deg, #1a1023, #0d0812 75%);
+    box-shadow: 0 25px 80px #08050d88;
+}
+
+.kiran-spotlight::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 380px;
+    height: 380px;
+    top: -230px;
+    right: -100px;
+    border: 1px solid #c080df33;
+    border-radius: 50%;
+    box-shadow: 0 0 80px #a855d822, inset 0 0 60px #a855d811;
+    animation: kiranSpotlightOrbit 28s linear infinite;
+}
+
+.kiran-spotlight-image {
+    min-height: 390px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #9a5db7;
+    border-radius: 48% 48% 20px 20px;
+    background: linear-gradient(145deg, #49225d, #160d20);
+    box-shadow: 0 18px 60px #a855d833;
+}
+
+.kiran-spotlight-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    animation: kiranSpotlightFloat 7s ease-in-out infinite;
+    transition: transform .7s ease;
+}
+
+.kiran-spotlight-image:hover img {
+    transform: scale(1.05);
+}
+
+.kiran-spotlight-badge {
+    position: absolute;
+    right: 12px;
+    bottom: 20px;
+    padding: 12px 16px;
+    border: 1px solid #9a5db7;
+    border-radius: 30px;
+    background: #160d20ed;
+    color: #f0d7ff;
+    font-size: 8px;
+    letter-spacing: 2px;
+    animation: labelFloat 4s ease-in-out infinite;
+}
+
+.kiran-spotlight-copy {
+    position: relative;
+}
+
+.kiran-spotlight-copy h2 {
+    margin-top: 20px;
+    font-size: clamp(48px, 6vw, 76px);
+    line-height: 1;
+    letter-spacing: -4px;
+}
+
+.kiran-spotlight-tagline {
+    margin-top: 17px;
+    color: #d8a5ee;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.kiran-spotlight-description {
+    margin-top: 22px;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.kiran-spotlight-copy h3 {
+    margin-top: 26px;
+    color: #f2e5f6;
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+}
+
+.kiran-spotlight-expertise {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 20px;
+    margin-top: 15px;
+    list-style: none;
+}
+
+.kiran-spotlight-expertise li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #d4b3e5;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.kiran-spotlight-expertise li::before {
+    content: "\2726";
+    flex: 0 0 auto;
+    color: #e4adf9;
+}
+
+.kiran-spotlight-poster-copy {
+    margin-top: 30px;
+    padding: 16px 0 16px 20px;
+    border-left: 2px solid #c17ce0;
+    color: #f5eafa;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(18px, 2vw, 24px);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+@keyframes kiranSpotlightFloat {
+    0%, 100% { transform: scale(1) translateY(0); }
+    50% { transform: scale(1.025) translateY(-7px); }
+}
+
+@keyframes kiranSpotlightOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
 /* ========================================
    DINKY TEAM INTRODUCTION
 ======================================== */
@@ -1963,6 +2109,15 @@ footer p {
         justify-self: center;
     }
 
+    .kiran-spotlight {
+        grid-template-columns: minmax(180px, .7fr) 1.3fr;
+        gap: 30px;
+    }
+
+    .kiran-spotlight-image {
+        min-height: 320px;
+    }
+
     .dinky-intro-hero {
         padding-right: 7%;
         padding-left: 7%;
@@ -2065,6 +2220,18 @@ footer p {
         align-items: flex-start;
     }
 
+    .kiran-spotlight {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-top: 60px;
+    }
+
+    .kiran-spotlight-image {
+        width: min(100%, 340px);
+        min-height: 380px;
+        justify-self: center;
+    }
+
     .dinky-intro-hero {
         min-height: auto;
         padding: 130px 7% 90px;
@@ -2130,6 +2297,18 @@ footer p {
     .founder-card:last-child {
         grid-column: auto;
         max-width: none;
+    }
+
+    .kiran-spotlight {
+        padding: 22px;
+    }
+
+    .kiran-spotlight-image {
+        min-height: 320px;
+    }
+
+    .kiran-spotlight-expertise {
+        grid-template-columns: 1fr;
     }
 
     .hero-heading {
