@@ -1354,6 +1354,79 @@ nav a:hover {
     line-height: 1.5;
 }
 
+.kiran-work-section {
+    margin-top: 85px;
+}
+
+.kiran-work-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 32px;
+}
+
+.kiran-work-heading h2 {
+    margin-top: 16px;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+.kiran-work-heading p {
+    max-width: 290px;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.kiran-work-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.kiran-work-item {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #51335f;
+    background: linear-gradient(145deg, #1a1023, #0d0812);
+    transition: transform .45s, border-color .45s, box-shadow .45s;
+}
+
+.kiran-work-item:hover {
+    transform: translateY(-8px);
+    border-color: #d18af0;
+    box-shadow: 0 18px 45px #a855d822;
+}
+
+.kiran-work-image {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #100918;
+}
+
+.kiran-work-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .65s cubic-bezier(.2,.7,.2,1);
+}
+
+.kiran-work-item:hover .kiran-work-image img {
+    transform: scale(1.05);
+}
+
+.kiran-work-item figcaption {
+    min-height: 55px;
+    padding: 16px 14px;
+    color: #ead9f2;
+    font-size: 10px;
+    letter-spacing: .5px;
+    line-height: 1.5;
+}
+
 @keyframes kiranSpotlightFloat {
     0%, 100% { transform: scale(1) translateY(0); }
     50% { transform: scale(1.025) translateY(-7px); }
@@ -2118,6 +2191,10 @@ footer p {
         min-height: 320px;
     }
 
+    .kiran-work-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .dinky-intro-hero {
         padding-right: 7%;
         padding-left: 7%;
@@ -2232,6 +2309,15 @@ footer p {
         justify-self: center;
     }
 
+    .kiran-work-section {
+        margin-top: 60px;
+    }
+
+    .kiran-work-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
     .dinky-intro-hero {
         min-height: auto;
         padding: 130px 7% 90px;
@@ -2309,6 +2395,15 @@ footer p {
 
     .kiran-spotlight-expertise {
         grid-template-columns: 1fr;
+    }
+
+    .kiran-work-grid {
+        gap: 10px;
+    }
+
+    .kiran-work-item figcaption {
+        padding: 12px 10px;
+        font-size: 9px;
     }
 
     .hero-heading {
