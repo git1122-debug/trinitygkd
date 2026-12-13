@@ -1192,6 +1192,33 @@ nav a:hover {
     letter-spacing: 1.5px;
 }
 
+.dinky-intro-link,
+.gunjan-intro-link,
+.kiran-intro-link {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    margin: 20px 14px 0 0;
+    color: #f0caff;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.dinky-intro-link:hover,
+.dinky-intro-link:focus-visible,
+.gunjan-intro-link:hover,
+.gunjan-intro-link:focus-visible,
+.kiran-intro-link:hover,
+.kiran-intro-link:focus-visible {
+    color: #fff;
+}
+
+.dinky-next-link {
+    display: inline-block;
+    margin-left: 20px;
+}
+
 .founder-card:hover .skill-list span {
     border-color: #a855d8;
     background: #a855d811;
@@ -1211,6 +1238,406 @@ nav a:hover {
 
 .founder-bottom span:last-child {
     color: #d9a2f3;
+}
+
+/* ========================================
+   DINKY TEAM INTRODUCTION
+======================================== */
+
+.dinky-page {
+    overflow: hidden;
+}
+
+.dinky-intro-hero {
+    min-height: 100vh;
+    padding: 150px 10% 110px;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 7%;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 75% 48%, #2b1438 0%, #11091a 38%, #08050d 76%);
+}
+
+.dinky-page-glow {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    left: -250px;
+    top: 12%;
+    border-radius: 50%;
+    background: #a855d81c;
+    filter: blur(80px);
+    animation: glowBreath 7s ease-in-out infinite alternate;
+}
+
+.dinky-intro-copy,
+.dinky-portrait-wrap {
+    position: relative;
+    z-index: 1;
+}
+
+.dinky-intro-copy .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dinky-eyebrow {
+    margin-top: 55px;
+    color: #d8a5ee;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.dinky-title {
+    margin-top: 14px;
+    font-size: clamp(68px, 9vw, 125px);
+    line-height: .98;
+    letter-spacing: -7px;
+}
+
+.dinky-lead {
+    max-width: 500px;
+    margin-top: 28px;
+    color: #f2e5f6;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(22px, 2.7vw, 34px);
+    line-height: 1.4;
+}
+
+.dinky-description {
+    max-width: 490px;
+    margin: 22px 0 30px;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.dinky-intro-copy .primary-btn {
+    display: inline-flex;
+}
+
+.dinky-portrait-wrap {
+    width: min(100%, 440px);
+    aspect-ratio: .82;
+    justify-self: center;
+    display: grid;
+    place-items: center;
+}
+
+.dinky-portrait-frame {
+    position: relative;
+    z-index: 1;
+    width: 76%;
+    height: 84%;
+    overflow: hidden;
+    border: 1px solid #d9a2f377;
+    border-radius: 48% 48% 22px 22px;
+    background: linear-gradient(145deg, #432057, #160d20);
+    box-shadow: 0 30px 100px #a855d833, 0 0 55px #a855d822;
+    animation: dinkyPortraitFloat 6s ease-in-out infinite;
+}
+
+.dinky-portrait-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 60%, #10091888);
+    pointer-events: none;
+}
+
+.dinky-portrait-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.dinky-portrait-wrap:hover .dinky-portrait-frame img {
+    transform: scale(1.06);
+}
+
+.dinky-portrait-orbit {
+    position: absolute;
+    width: 92%;
+    height: 92%;
+    border: 1px solid #c67be544;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.dinky-orbit-one {
+    animation: dinkyOrbit 24s linear infinite;
+}
+
+.dinky-orbit-one::before,
+.dinky-orbit-two::after {
+    content: "\2726";
+    position: absolute;
+    top: 12%;
+    left: 18%;
+    color: #f0b7ef;
+    font-size: 17px;
+    text-shadow: 0 0 20px #f0b7ef;
+}
+
+.dinky-orbit-two {
+    width: 105%;
+    height: 77%;
+    border-style: dashed;
+    opacity: .7;
+    animation: dinkyOrbit 32s linear infinite reverse;
+}
+
+.dinky-orbit-two::after {
+    top: auto;
+    left: auto;
+    right: 12%;
+    bottom: 15%;
+    color: #d9a2f3;
+    font-size: 13px;
+}
+
+.dinky-portrait-label {
+    position: absolute;
+    z-index: 2;
+    right: -2%;
+    bottom: 14%;
+    padding: 13px 17px;
+    border: 1px solid #8e56a7;
+    border-radius: 30px;
+    background: #160d20eF;
+    color: #f0d7ff;
+    font-size: 8px;
+    letter-spacing: 2px;
+    box-shadow: 0 10px 35px #08050d88;
+    animation: labelFloat 4s ease-in-out infinite;
+}
+
+.dinky-label-sparkle {
+    margin-right: 7px;
+    color: #efb5ff;
+}
+
+.dinky-floating-note {
+    position: absolute;
+    z-index: 2;
+    color: #c9a4db;
+    font-size: 8px;
+    letter-spacing: 2px;
+    animation: labelFloat 5s ease-in-out infinite;
+}
+
+.dinky-note-one {
+    left: -3%;
+    top: 24%;
+}
+
+.dinky-note-two {
+    right: -4%;
+    top: 30%;
+    animation-delay: -2s;
+}
+
+.dinky-scroll-note {
+    position: absolute;
+    left: 10%;
+    bottom: 35px;
+    color: #947ca1;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.dinky-expertise {
+    background: radial-gradient(ellipse at 50% 0%, #1a0d25, #09060d 70%);
+}
+
+.dinky-expertise-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin: 35px 0 55px;
+}
+
+.dinky-expertise-heading h2,
+.dinky-back h2 {
+    font-size: clamp(45px, 6vw, 78px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+}
+
+.dinky-expertise-heading p {
+    max-width: 280px;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.dinky-expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.kiran-expertise-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dinky-skill-card {
+    min-height: 260px;
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #543462;
+    background: linear-gradient(145deg, #1a1023, #0d0812);
+    transition: transform .45s, border-color .45s, box-shadow .45s;
+}
+
+.dinky-skill-card:nth-child(even) {
+    transition-delay: .08s;
+}
+
+.dinky-skill-card:hover {
+    transform: translateY(-10px);
+    border-color: #d18af0;
+    box-shadow: 0 18px 45px #a855d822;
+}
+
+.dinky-skill-number {
+    color: #a989ba;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.dinky-skill-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    margin: 32px 0 20px;
+    place-items: center;
+    border: 1px solid #8955a1;
+    border-radius: 50%;
+    color: #edc4ff;
+    font-size: 18px;
+    transition: transform .5s, background .5s;
+}
+
+.dinky-skill-card:hover .dinky-skill-icon {
+    transform: rotate(12deg) scale(1.1);
+    background: #a855d833;
+}
+
+.dinky-skill-card h3 {
+    color: #f5eafa;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.dinky-skill-card p {
+    margin-top: 12px;
+    color: #ab98b6;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.dinky-quote-section {
+    min-height: 390px;
+    padding: 90px 9%;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: linear-gradient(110deg, #100918, #1b0e26, #100918);
+}
+
+.dinky-quote-orb {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: #a855d822;
+    filter: blur(50px);
+    animation: glowBreath 5s ease-in-out infinite alternate;
+}
+
+.dinky-quote-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.dinky-quote-mark {
+    display: block;
+    height: 65px;
+    color: #d18af0;
+    font-family: "Playfair Display", serif;
+    font-size: 100px;
+    line-height: 1;
+}
+
+.dinky-quote-content p {
+    color: #f5eafa;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.35;
+}
+
+.dinky-quote-credit {
+    display: inline-block;
+    margin-top: 25px;
+    color: #c99be0;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.dinky-quote-sparkle {
+    position: absolute;
+    color: #e0a6f6;
+    animation: sparkleRotate 7s linear infinite;
+}
+
+.dinky-quote-sparkle-one {
+    top: 25%;
+    left: 13%;
+    font-size: 26px;
+}
+
+.dinky-quote-sparkle-two {
+    right: 14%;
+    bottom: 22%;
+    font-size: 34px;
+    animation-direction: reverse;
+}
+
+.dinky-back {
+    background: radial-gradient(ellipse at 50% 100%, #20102c, #08050d 70%);
+    text-align: center;
+}
+
+.dinky-back h2 {
+    margin: 24px 0 30px;
+}
+
+.dinky-back .primary-btn {
+    display: inline-flex;
+}
+
+@keyframes dinkyPortraitFloat {
+    0%, 100% { transform: translateY(0) rotate(-1deg); }
+    50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+@keyframes dinkyOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
 }
 
 
@@ -1558,6 +1985,16 @@ footer p {
         justify-self: center;
     }
 
+    .dinky-intro-hero {
+        padding-right: 7%;
+        padding-left: 7%;
+        gap: 4%;
+    }
+
+    .dinky-expertise-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
 
 @media(max-width:750px) {
@@ -1650,6 +2087,39 @@ footer p {
         align-items: flex-start;
     }
 
+    .dinky-intro-hero {
+        min-height: auto;
+        padding: 130px 7% 90px;
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .dinky-eyebrow {
+        margin-top: 40px;
+    }
+
+    .dinky-title {
+        font-size: clamp(68px, 16vw, 100px);
+        letter-spacing: -5px;
+    }
+
+    .dinky-portrait-wrap {
+        width: min(88%, 400px);
+    }
+
+    .dinky-scroll-note {
+        display: none;
+    }
+
+    .dinky-expertise-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dinky-expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
@@ -1669,6 +2139,14 @@ footer p {
     .services-grid,
     .founder-grid {
         grid-template-columns: 1fr;
+    }
+
+    .dinky-expertise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dinky-skill-card {
+        min-height: 230px;
     }
 
     .founder-card:last-child {
@@ -1703,6 +2181,24 @@ footer p {
     .founder-heading h2 {
         font-size: 48px;
         letter-spacing: -2px;
+    }
+
+    .dinky-expertise-heading h2,
+    .dinky-back h2 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .dinky-floating-note {
+        font-size: 7px;
+    }
+
+    .dinky-note-one {
+        left: -8%;
+    }
+
+    .dinky-note-two {
+        right: -8%;
     }
 
     .contact h2 {

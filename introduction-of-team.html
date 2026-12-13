@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet Dinky, the creative mind behind Trinity's reels, social media visuals and creative storytelling.">
+    <title>Meet Dinky | TRINITY Creative Digital Agency</title>
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="loader">
+    <div class="loader-logo"><span>T</span></div>
+    <h1>TRINITY</h1>
+    <p>WHERE CREATIVITY MEETS INTELLIGENCE</p>
+    <div class="loader-line"><span></span></div>
+</div>
+
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<header class="navbar">
+    <a href="index.html#home" class="brand">
+        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" fill="#160d20" stroke="#a855d8" stroke-width="2"></circle>
+            <text x="32" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#efc7ff">T</text>
+            <path d="m48 11 2.2 5.3L56 18.5l-5.8 2.2L48 26l-2.2-5.3L40 18.5l5.8-2.2z" fill="#d18af0"></path>
+        </svg>
+        <div>
+            TRINITY
+            <small>CREATIVE DIGITAL AGENCY</small>
+        </div>
+    </a>
+
+    <nav id="navMenu">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#team">Founders</a>
+        <a href="index.html#contact" class="nav-contact">Let's Talk ↗</a>
+    </nav>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation menu">☰</button>
+</header>
+
+<main class="dinky-page">
+    <section class="dinky-intro-hero" id="dinky-profile">
+        <div class="dinky-page-glow" aria-hidden="true"></div>
+        <div class="dinky-intro-copy">
+            <div class="section-label reveal">
+                <span class="live-dot"></span>
+                INTRODUCTION OF THE TEAM
+            </div>
+            <p class="dinky-eyebrow reveal">THE CREATIVE MIND BEHIND THE VISUALS</p>
+            <h1 class="dinky-title reveal">
+                Meet <span class="gradient-text serif">Dinky.</span>
+            </h1>
+            <p class="dinky-lead reveal">
+                The creative force turning ideas into visuals
+                that make every scroll worth stopping for.
+            </p>
+            <p class="dinky-description reveal">
+                From engaging reels to eye-catching social media
+                posts and beautifully designed carousels, Dinky
+                brings stories to life with imagination, intention
+                and a sharp eye for detail.
+            </p>
+            <a href="#dinky-expertise" class="primary-btn reveal">
+                Explore her expertise <span>↓</span>
+            </a>
+        </div>
+
+        <div class="dinky-portrait-wrap reveal">
+            <div class="dinky-portrait-orbit dinky-orbit-one" aria-hidden="true"></div>
+            <div class="dinky-portrait-orbit dinky-orbit-two" aria-hidden="true"></div>
+            <div class="dinky-portrait-frame">
+                <img src="dinky.jpeg" alt="Dinky, the creative visual storyteller at Trinity">
+            </div>
+            <div class="dinky-portrait-label">
+                <span class="dinky-label-sparkle">✦</span>
+                VISUAL STORYTELLER
+            </div>
+            <div class="dinky-floating-note dinky-note-one" aria-hidden="true">IDEAS → VISUALS</div>
+            <div class="dinky-floating-note dinky-note-two" aria-hidden="true">✧ CREATIVE ENERGY</div>
+        </div>
+        <div class="dinky-scroll-note" aria-hidden="true">SCROLL TO MEET THE CREATIVE MIND ↓</div>
+    </section>
+
+    <section class="dinky-expertise section" id="dinky-expertise">
+        <div class="section-label reveal">HER EXPERTISE / WHAT SHE BRINGS TO THE FRAME</div>
+        <div class="dinky-expertise-heading reveal">
+            <h2>Ideas with<br><span class="gradient-text serif">visual impact.</span></h2>
+            <p>Thoughtful creativity, crafted to catch the eye and make a story stay.</p>
+        </div>
+
+        <div class="dinky-expertise-grid">
+            <article class="dinky-skill-card reveal">
+                <span class="dinky-skill-number">01</span>
+                <span class="dinky-skill-icon" aria-hidden="true">▷</span>
+                <h3>Reel Creation<br>&amp; Editing</h3>
+                <p>Short-form videos with rhythm, energy and a story worth watching.</p>
+            </article>
+            <article class="dinky-skill-card reveal">
+                <span class="dinky-skill-number">02</span>
+                <span class="dinky-skill-icon" aria-hidden="true">✳</span>
+                <h3>Social Media<br>Post Designing</h3>
+                <p>Scroll-stopping posts that bring a brand's personality into focus.</p>
+            </article>
+            <article class="dinky-skill-card reveal">
+                <span class="dinky-skill-number">03</span>
+                <span class="dinky-skill-icon" aria-hidden="true">▤</span>
+                <h3>Carousel &amp;<br>Poster Designing</h3>
+                <p>Beautifully designed layouts that make every frame feel connected.</p>
+            </article>
+            <article class="dinky-skill-card reveal">
+                <span class="dinky-skill-number">04</span>
+                <span class="dinky-skill-icon" aria-hidden="true">✧</span>
+                <h3>Creative Visual<br>Storytelling</h3>
+                <p>Turning a spark of an idea into a visual story people remember.</p>
+            </article>
+            <article class="dinky-skill-card reveal">
+                <span class="dinky-skill-number">05</span>
+                <span class="dinky-skill-icon" aria-hidden="true">◈</span>
+                <h3>Content<br>Presentation</h3>
+                <p>Presenting ideas with clarity, character and a polished finish.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="dinky-quote-section">
+        <div class="dinky-quote-orb" aria-hidden="true"></div>
+        <div class="dinky-quote-content reveal">
+            <span class="dinky-quote-mark" aria-hidden="true">“</span>
+            <p>She believes every scroll deserves something worth stopping for!</p>
+            <span class="dinky-quote-credit">DINKY / THE VISUAL STORYTELLER</span>
+        </div>
+        <div class="dinky-quote-sparkle dinky-quote-sparkle-one" aria-hidden="true">✦</div>
+        <div class="dinky-quote-sparkle dinky-quote-sparkle-two" aria-hidden="true">✧</div>
+    </section>
+
+    <section class="dinky-back section">
+        <div class="reveal">
+            <span class="section-label">THREE MINDS. ONE CREATIVE UNIVERSE.</span>
+            <h2>Meet the rest of<br><span class="gradient-text serif">the Trinity.</span></h2>
+            <a href="index.html#team" class="primary-btn">
+                Explore the team <span>↗</span>
+            </a>
+            <a href="introduction-of-gunjan.html" class="text-arrow dinky-next-link">
+                Meet Gunjan <span>↗</span>
+            </a>
+            <a href="introduction-of-kiran.html" class="text-arrow dinky-next-link">
+                Meet Kiran <span>↗</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="index.html#home" class="footer-brand">TRINITY <span>✦</span></a>
+    <p>Where Creativity Meets Intelligence.</p>
+    <div class="footer-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#team">Founders</a>
+        <a href="introduction-of-team.html">Meet Dinky</a>
+        <a href="introduction-of-gunjan.html">Meet Gunjan</a>
+        <a href="introduction-of-kiran.html">Meet Kiran</a>
+    </div>
+    <span class="copyright">© 2026 TRINITY CREATIVE AGENCY</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
