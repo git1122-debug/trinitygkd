@@ -1145,28 +1145,6 @@ nav a:hover {
     min-height: 65px;
 }
 
-.founder-phone {
-    position: relative;
-    z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    margin-top: 12px;
-    padding: 8px 11px;
-    border: 1px solid #51335f;
-    border-radius: 20px;
-    color: #efc7ff;
-    font-size: 11px;
-    text-decoration: none;
-    transition: border-color .3s, background .3s;
-}
-
-.founder-phone:hover,
-.founder-phone:focus-visible {
-    border-color: #d18af0;
-    background: #a855d822;
-}
-
 .skill-list {
     display: flex;
     flex-wrap: wrap;
